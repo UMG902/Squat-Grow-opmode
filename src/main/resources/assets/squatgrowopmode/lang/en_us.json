@@ -1,0 +1,13 @@
+{
+  "itemGroup.squatgrowopmode": "Example Mod Tab",
+  "block.squatgrowopmode.example_block": "Example Block",
+  "item.squatgrowopmode.example_item": "Example Item",
+
+  "squatgrowopmode.configuration.title": "squat grow op mode Configs",
+  "squatgrowopmode.configuration.section.squatgrowopmode.common.toml": "squat grow op mode Configs",
+  "squatgrowopmode.configuration.section.squatgrowopmode.common.toml.title": "squat grow op mode Configs",
+  "squatgrowopmode.configuration.items": "Item List",
+  "squatgrowopmode.configuration.logDirtBlock": "Log Dirt Block",
+  "squatgrowopmode.configuration.magicNumberIntroduction": "Magic Number Text",
+  "squatgrowopmode.configuration.magicNumber": "Magic Number"
+}
